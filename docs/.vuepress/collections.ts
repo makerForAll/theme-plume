@@ -125,7 +125,17 @@ const guide = defineCollection({
       items: [
         // '1.ylfdc-land',ylfdc-company.md
         { text: '公司-基础运营',icon: 'noto:light-bulb',link: '/guide/ylfdc/ylfdc-company.md'},
-        { text: '业务线-土地运营(待上线)',icon: 'game-icons:light-bulb'},
+        {
+          text: '业务线-土地运营',
+          icon: 'game-icons:light-bulb',
+          collapsed: true,
+          items: [
+            { text: '1期景观工程', icon: 'mdi:land-fields', link: '/guide/ylfdc/0.ylfdc-land-1.md' },
+            { text: '山体公园工程', icon: 'mdi:land-fields', link: '/guide/ylfdc/0.ylfdc-land-1_1.md' },
+            { text: '2期景观工程', icon: 'mdi:land-fields', link: '/guide/ylfdc/0.ylfdc-land-2.md' },
+            { text: '3期景观工程', icon: 'mdi:land-fields', link: '/guide/ylfdc/0.ylfdc-land-3.md' },
+          ],
+        },
         { text: '业务线-维护相关',icon: 'game-icons:light-bulb',link: '/guide/ylfdc/1.ylfdc-maintenance.md'},
         { text: '业务线-不动产1运营(商铺)',icon: 'noto:light-bulb',link: '/guide/ylfdc/2.ylfdc-shop2.md'},
         { text: '业务线-不动产2运营(商品房)',icon: 'noto:light-bulb',link: '/guide/ylfdc/3.ylfdc-house.md'},
